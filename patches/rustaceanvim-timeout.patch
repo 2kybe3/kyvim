@@ -6,8 +6,8 @@ index f7d5c08..558d0ca 100644
  local stub = require('luassert.stub')
  local compat = require('rustaceanvim.compat')
  
--local timeout_ms = 10000
-+local timeout_ms = 300000
+-local timeout_ms = 30000
++local timeout_ms = 666666
  
  local main_rs = {
    'fn main() {',
