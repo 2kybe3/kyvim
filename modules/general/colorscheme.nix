@@ -4,7 +4,7 @@
 }:
 {
   extraPlugins = [
-    (basenix.themes.vimTheme "kyvim")
+    (basenix.themes.vim "kyvim")
   ];
   extraConfigLua = ''
     vim.g.tinted_background_transparent = 1
