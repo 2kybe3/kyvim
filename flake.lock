@@ -13,11 +13,11 @@
         "treefmt-nix": []
       },
       "locked": {
-        "lastModified": 1798222561,
-        "narHash": "sha256-VKqjE/ffTxZtQ7kFoQU3Pr1T0rKq0ZXHp1NcD9yWiNs=",
+        "lastModified": 1798223486,
+        "narHash": "sha256-X/Nka+/brXqZppxAyTtwJl6UuXV2o4XIMrOPNBautMo=",
         "ref": "refs/heads/main",
-        "rev": "3862d67c8520325ee2c86594c72d0691a9abd366",
-        "revCount": 48,
+        "rev": "d2fa38f4d4c24f3b66158aae3fe0e24b9341c1fb",
+        "revCount": 51,
         "type": "git",
         "url": "https://git.kybe.xyz/2kybe3/basenix.git"
       },
@@ -61,11 +61,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797493581,
-        "narHash": "sha256-HMxPvn+E8xe2pPmMSAfY5wTMsLiTMo8adcwFCTZ0T9A=",
+        "lastModified": 1798263493,
+        "narHash": "sha256-Xzd94Vb2UCVgPn2bCJ3LAsga+oRiIb8/d8sUdNqcZNY=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "1e69be93f90631933f1b6cb823bc985c152d2575",
+        "rev": "dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0",
         "type": "github"
       },
       "original": {
@@ -101,11 +101,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1796767873,
-        "narHash": "sha256-x3cu6AZKei3BG8NfQTQ0jX06tDyxgHGB1hl9WzNx1ug=",
+        "lastModified": 1798411983,
+        "narHash": "sha256-qMXFxywZDhAMCWvAUlWzzFW3aIQMqjiinYSHq26nPuE=",
         "owner": "nix-community",
         "repo": "nixvim",
-        "rev": "7a670a66c735f4d27b61975625582d535ae85644",
+        "rev": "12e8f8b1de16e641ba308d9f8988bb36e30c6451",
         "type": "github"
       },
       "original": {
