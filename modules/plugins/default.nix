@@ -5,7 +5,6 @@
     actions-preview.enable = true; # Preview LSP actions
     fidget.enable = true; # Show what's going on
     markdown-preview.enable = true; # :MarkdownPreview
-    nix-develop.enable = true; # :NixDevelop / :NixShell
     render-markdown.enable = true;
     roslyn.enable = true; # C# lsp
     typst-preview.enable = true; # Typst my beloved
